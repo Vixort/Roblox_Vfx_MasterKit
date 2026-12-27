@@ -1,0 +1,10 @@
+{
+  "name": "roblox-vfx-masterkit",
+  "version": "2.2.0",
+  "description": "Package, document, test, and prepare finished Roblox VFX packs for sale.",
+  "author": {
+    "name": "Roblox VFX Master Kit"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["roblox", "vfx", "packaging", "creator-store"]
+}

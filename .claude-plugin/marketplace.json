@@ -1,0 +1,14 @@
+{
+  "name": "roblox-vfx-masterkit",
+  "description": "Roblox VFX pack productization skill and export command.",
+  "owner": {
+    "name": "Roblox VFX Master Kit"
+  },
+  "plugins": [
+    {
+      "name": "roblox-vfx-masterkit",
+      "source": "./",
+      "description": "Package, document, test, and prepare finished Roblox VFX packs for sale."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Local backups and tool notes
+_backup/
+.humantic/
+
+# Never publish products or customer deliverables by accident
+*.rbxm
+*.rbxmx
+*.rbxl
+*.rbxlx
+*.zip
+*_EXPORT_*/
+
+# Secrets and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
